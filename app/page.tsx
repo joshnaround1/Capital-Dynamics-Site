@@ -301,7 +301,10 @@ export default function HomePage() {
                 <input className="mt-4 w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:outline-none" placeholder="Property Address" />
                 <textarea className="mt-4 min-h-[160px] w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:outline-none" placeholder="Tell us about the property or your situation" />
                 <button className="mt-4 w-full rounded-2xl bg-slate-900 px-6 py-3 text-sm font-semibold text-white shadow-lg transition hover:scale-[1.01]">
-                  Request My Offer
+                  Request My Offer<p className="mt-4 text-center text-xs text-slate-500">
+  By submitting this form, you agree to receive text messages from Capital Dynamics.
+  Message and data rates may apply. Reply STOP to opt out.
+</p>
                 </button>
                 <p className="mt-4 text-center text-sm text-slate-500">
                   No obligation. No pressure. Just a real conversation about your options.
